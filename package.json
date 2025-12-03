@@ -1,0 +1,78 @@
+{
+  "name": "casingfriend",
+  "displayName": "casingFriend",
+  "description": "Change casing at a single keystroke",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.106.1"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "casingfriend.toCamelCase",
+        "title": "CasingFriend to camelCase"
+      },
+      {
+        "command": "casingfriend.toPascalCase",
+        "title": "CasingFriend to PascalCase"
+      },
+      {
+        "command": "casingfriend.toSnakeCase",
+        "title": "CasingFriend to snake_case"
+      },
+      {
+        "command": "casingfriend.toScreamingSnakeCase",
+        "title": "CasingFriend to SCREAMING_SNAKE_CASE"
+      },
+      {
+        "command": "casingfriend.toKebabCase",
+        "title": "CasingFriend to kebab-case"
+      },
+      {
+        "command": "casingfriend.toTrainCase",
+        "title": "CasingFriend to Train-Case"
+      },
+      {
+        "command": "casingfriend.toTitleCase",
+        "title": "CasingFriend to Title Case"
+      },
+      {
+        "command": "casingfriend.toSentenceCase",
+        "title": "CasingFriend to Sentence case"
+      },
+      {
+        "command": "casingfriend.toUpperCase",
+        "title": "CasingFriend to UPPERCASE"
+      },
+      {
+        "command": "casingfriend.toLowerCase",
+        "title": "CasingFriend to lowercase"
+      },
+      {
+        "command": "casingfriend.toDotCase",
+        "title": "CasingFriend to dot.case"
+      },
+      {
+        "command": "casingfriend.toPathCase",
+        "title": "CasingFriend to path/case"
+      }
+    ]
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.106.1",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "eslint": "^9.39.1",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
